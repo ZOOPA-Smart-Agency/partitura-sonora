@@ -8,3 +8,7 @@ Web interactiva del proyecto de cartografía sonora del Grupo 03 (Teorías Crít
 - `material/` — composición final en SVG y PDF, y los datos de los 52 puntos en JSON.
 
 Para publicarla basta con servir la carpeta tal cual (GitHub Pages, Cloudflare Pages o Netlify).
+
+## Publicación
+
+La web está en https://partitura-sonora.pages.dev. Cada cambio en `main` se publica solo con GitHub Actions (`.github/workflows/publicar.yml`).
